@@ -1,2 +1,7 @@
+part3_results/
+.ipynb_checkpoints/
 dataset_grains_ml_paper2/
-dataset_grains_random_vf
+__pycache__/
+*.pyc
+.venv/
+venv/
